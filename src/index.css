@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Patrick Hand', cursive, system-ui, sans-serif;
+  touch-action: none;
+}
+
+.font-display {
+  font-family: 'Fredoka', system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.ink-outline {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #070c18;
+  text-shadow: 3px 4px 0 #070c18;
+}
+
+.ink-outline-sm {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2.5px #070c18;
+  text-shadow: 2px 2px 0 #070c18;
+}
+
+@keyframes hudEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.animate-hud-enter {
+  animation: hudEnter 280ms ease-out both;
+}
